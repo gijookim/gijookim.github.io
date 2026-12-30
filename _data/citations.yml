@@ -1,8 +1,8 @@
 metadata:
-  last_updated: '2026-11-23'
+  last_updated: '2026-12-30'
 papers:
   nyhZ_9EAAAAJ:2osOgNQ5qMEC:
-    citations: 36
+    citations: 37
     title: Improving the robustness of reservoir operations with stochastic dynamic programming
     year: '2021'
   nyhZ_9EAAAAJ:4TOpqqG69KYC:
@@ -38,7 +38,7 @@ papers:
     title: Identifying the Key Drivers of Global and Regional Food-Energy-Water Security Outcomes through Scenario Discovery
     year: '2024'
   nyhZ_9EAAAAJ:Tyk-4Ss8FVUC:
-    citations: 13
+    citations: 14
     title: Elicitation of drought alternatives based on water policy council and the role of shared vision model
     year: '2019'
   nyhZ_9EAAAAJ:ULOm3_A8WrAC:
@@ -50,7 +50,7 @@ papers:
     title: How does the coupling of real-world policies with optimization models expand the practicality of solutions in reservoir operation problems?
     year: '2021'
   nyhZ_9EAAAAJ:Y0pCki6q_DkC:
-    citations: 11
+    citations: 12
     title: Adaptive Reservoir Management by Reforming the Zone-based Hedging Rules against Multi-year Droughts
     year: '2022'
   nyhZ_9EAAAAJ:YOwf2qJgpHMC:
@@ -70,7 +70,7 @@ papers:
     title: Incorporation of robustness and adaptiveness into reservoir operations under climate change
     year: '2020'
   nyhZ_9EAAAAJ:kNdYIx-mwKoC:
-    citations: 2
+    citations: 3
     title: Discovering the multisectoral impacts of global energy sector outcomes through multiple ensemble aggregation measures
     year: '2025'
   nyhZ_9EAAAAJ:qjMakFHDy7sC:
